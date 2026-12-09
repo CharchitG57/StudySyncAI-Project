@@ -1,0 +1,11 @@
+Normalization is the process of organizing data to reduce redundancy.
+
+First Normal Form or 1NF requires atomic values.
+
+Second Normal Form or 2NF removes partial dependencies.
+
+Third Normal Form or 3NF removes transitive dependencies.
+
+A transaction is a sequence of database operations treated as a single unit of work.
+
+ACID properties are Atomicity, Consistency, Isolation, and Durability.

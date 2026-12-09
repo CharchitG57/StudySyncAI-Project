@@ -1,0 +1,2 @@
+Operating Systems - Virtual Memory and Paging
+Paging is a memory management scheme that eliminates the need for contiguous allocation of physical memory. The physical address space is broken into fixed-sized blocks called frames. Logical address space is divided into blocks of the same size called pages. When a process is executed, its pages are loaded into any available memory frames from backing store. Page replacement algorithms like FIFO, LRU, and Optimal are used when page faults occur.
